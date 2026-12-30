@@ -1,0 +1,12 @@
+[
+  {"id":"q01","question":"What are the strategic goals for human resource development in AI?","section":5,"clauses":["5.1.2.","5.1.4."]},
+  {"id":"q02","question":"Süni intellekt sahəsində kadr potensialını artırmaq üçün hansı təlim tədbirləri nəzərdə tutulur?","section":6,"clauses":["6.1.3.2.1.","6.1.3.2.2.","6.1.3.2.3."]},
+  {"id":"q03","question":"Azərbaycanın süni intellekt üzrə infrastruktur planları nələrdir?","section":6,"clauses":["6.1.2.2.1.","6.1.2.2.2."]},
+  {"id":"q04","question":"What measures are planned for ethical AI and personal data protection?","section":6,"clauses":["6.1.1.2.3.","6.1.1.2.4."]},
+  {"id":"q05","question":"Strategiyanın maliyyələşdirilməsi hansı mənbələrdən təmin olunur?","section":7,"clauses":[]},
+  {"id":"q06","question":"Süni intellekt üzrə sahibkarlara və investorlara hansı dəstək nəzərdə tutulur?","section":6,"clauses":["6.1.4.2.1.","6.1.4.2.2."]},
+  {"id":"q07","question":"What are the strategy's target indicators?","section":4,"clauses":[]},
+  {"id":"q08","question":"Which strategic objective relates to AI in public administration?","section":5,"clauses":["5.1.3."]},
+  {"id":"q09","question":"Məlumatların təhlükəsizliyi və məxfiliyi üçün hansı tədbirlər planlaşdırılır?","section":6,"clauses":["6.1.2.2.3.","6.1.1.2.4."]},
+  {"id":"q10","question":"Süni intellekt mütəxəssisləri üçün təhsil və səriştə baxımından hansı nəticələr gözlənilir?","section":6,"clauses":["6.1.3.3.1.","6.1.3.3.2."]}
+]

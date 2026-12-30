@@ -1,0 +1,520 @@
+{
+  "initial_k": 10,
+  "final_k": 3,
+  "questions": 10,
+  "summary": {
+    "initial_at_k": {
+      "hit": 0.8,
+      "precision": 0.09000000000000001,
+      "recall": 0.6,
+      "mrr": 0.33916666666666667,
+      "ndcg": 0.37384635481111833
+    },
+    "baseline_at_final_k": {
+      "hit": 0.4,
+      "precision": 0.13333333333333333,
+      "recall": 0.3,
+      "mrr": 0.26666666666666666,
+      "ndcg": 0.24197207891481876
+    },
+    "reranked_at_final_k": {
+      "hit": 0.6,
+      "precision": 0.2333333333333333,
+      "recall": 0.5,
+      "mrr": 0.48333333333333334,
+      "ndcg": 0.45
+    },
+    "mean_retrieval_ms": 20.865416499987077,
+    "mean_reranking_ms": 3854.1263160000085
+  },
+  "per_question": [
+    {
+      "id": "q01",
+      "question": "What are the strategic goals for human resource development in AI?",
+      "gold": [
+        "C045",
+        "C046"
+      ],
+      "initial_ids": [
+        "C045",
+        "C044",
+        "C052",
+        "C051",
+        "C015",
+        "C009",
+        "C010",
+        "C006",
+        "C063",
+        "C062"
+      ],
+      "reranked_ids": [
+        "C045",
+        "C006",
+        "C009"
+      ],
+      "initial_at_k": {
+        "hit": 1.0,
+        "precision": 0.1,
+        "recall": 0.5,
+        "mrr": 1.0,
+        "ndcg": 0.6131471927654584
+      },
+      "baseline_at_final_k": {
+        "hit": 1.0,
+        "precision": 0.3333333333333333,
+        "recall": 0.5,
+        "mrr": 1.0,
+        "ndcg": 0.6131471927654584
+      },
+      "reranked_at_final_k": {
+        "hit": 1.0,
+        "precision": 0.3333333333333333,
+        "recall": 0.5,
+        "mrr": 1.0,
+        "ndcg": 0.6131471927654584
+      },
+      "retrieval_ms": 16.01450800001203,
+      "reranking_ms": 3559.0070850000757
+    },
+    {
+      "id": "q02",
+      "question": "Süni intellekt sahəsində kadr potensialını artırmaq üçün hansı təlim tədbirləri nəzərdə tutulur?",
+      "gold": [
+        "C064",
+        "C065"
+      ],
+      "initial_ids": [
+        "C009",
+        "C039",
+        "C036",
+        "C062",
+        "C066",
+        "C010",
+        "C063",
+        "C065",
+        "C008",
+        "C068"
+      ],
+      "reranked_ids": [
+        "C009",
+        "C068",
+        "C062"
+      ],
+      "initial_at_k": {
+        "hit": 1.0,
+        "precision": 0.1,
+        "recall": 0.5,
+        "mrr": 0.125,
+        "ndcg": 0.19342640361727081
+      },
+      "baseline_at_final_k": {
+        "hit": 0.0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "mrr": 0.0,
+        "ndcg": 0.0
+      },
+      "reranked_at_final_k": {
+        "hit": 0.0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "mrr": 0.0,
+        "ndcg": 0.0
+      },
+      "retrieval_ms": 19.68889499994475,
+      "reranking_ms": 3620.0154800000064
+    },
+    {
+      "id": "q03",
+      "question": "Azərbaycanın süni intellekt üzrə infrastruktur planları nələrdir?",
+      "gold": [
+        "C058",
+        "C059"
+      ],
+      "initial_ids": [
+        "C008",
+        "C071",
+        "C005",
+        "C009",
+        "C033",
+        "C004",
+        "C070",
+        "C010",
+        "C039",
+        "C072"
+      ],
+      "reranked_ids": [
+        "C008",
+        "C071",
+        "C070"
+      ],
+      "initial_at_k": {
+        "hit": 0.0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "mrr": 0.0,
+        "ndcg": 0.0
+      },
+      "baseline_at_final_k": {
+        "hit": 0.0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "mrr": 0.0,
+        "ndcg": 0.0
+      },
+      "reranked_at_final_k": {
+        "hit": 0.0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "mrr": 0.0,
+        "ndcg": 0.0
+      },
+      "retrieval_ms": 16.220558999975765,
+      "reranking_ms": 3133.945659999995
+    },
+    {
+      "id": "q04",
+      "question": "What measures are planned for ethical AI and personal data protection?",
+      "gold": [
+        "C053"
+      ],
+      "initial_ids": [
+        "C007",
+        "C013",
+        "C019",
+        "C063",
+        "C053",
+        "C015",
+        "C049",
+        "C065",
+        "C035",
+        "C050"
+      ],
+      "reranked_ids": [
+        "C063",
+        "C013",
+        "C053"
+      ],
+      "initial_at_k": {
+        "hit": 1.0,
+        "precision": 0.1,
+        "recall": 1.0,
+        "mrr": 0.2,
+        "ndcg": 0.38685280723454163
+      },
+      "baseline_at_final_k": {
+        "hit": 0.0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "mrr": 0.0,
+        "ndcg": 0.0
+      },
+      "reranked_at_final_k": {
+        "hit": 1.0,
+        "precision": 0.3333333333333333,
+        "recall": 1.0,
+        "mrr": 0.3333333333333333,
+        "ndcg": 0.5
+      },
+      "retrieval_ms": 16.172900000015034,
+      "reranking_ms": 4598.259761999998
+    },
+    {
+      "id": "q05",
+      "question": "Strategiyanın maliyyələşdirilməsi hansı mənbələrdən təmin olunur?",
+      "gold": [
+        "C078"
+      ],
+      "initial_ids": [
+        "C078",
+        "C010",
+        "C052",
+        "C051",
+        "C013",
+        "C057",
+        "C044",
+        "C002",
+        "C053",
+        "C045"
+      ],
+      "reranked_ids": [
+        "C078",
+        "C045",
+        "C052"
+      ],
+      "initial_at_k": {
+        "hit": 1.0,
+        "precision": 0.1,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0
+      },
+      "baseline_at_final_k": {
+        "hit": 1.0,
+        "precision": 0.3333333333333333,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0
+      },
+      "reranked_at_final_k": {
+        "hit": 1.0,
+        "precision": 0.3333333333333333,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0
+      },
+      "retrieval_ms": 16.69131699998161,
+      "reranking_ms": 3764.902922000033
+    },
+    {
+      "id": "q06",
+      "question": "Süni intellekt üzrə sahibkarlara və investorlara hansı dəstək nəzərdə tutulur?",
+      "gold": [
+        "C074"
+      ],
+      "initial_ids": [
+        "C011",
+        "C040",
+        "C072",
+        "C023",
+        "C077",
+        "C052",
+        "C053",
+        "C070",
+        "C009",
+        "C010"
+      ],
+      "reranked_ids": [
+        "C011",
+        "C072",
+        "C077"
+      ],
+      "initial_at_k": {
+        "hit": 0.0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "mrr": 0.0,
+        "ndcg": 0.0
+      },
+      "baseline_at_final_k": {
+        "hit": 0.0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "mrr": 0.0,
+        "ndcg": 0.0
+      },
+      "reranked_at_final_k": {
+        "hit": 0.0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "mrr": 0.0,
+        "ndcg": 0.0
+      },
+      "retrieval_ms": 40.15575500000068,
+      "reranking_ms": 3812.263671999972
+    },
+    {
+      "id": "q07",
+      "question": "What are the strategy's target indicators?",
+      "gold": [
+        "C044"
+      ],
+      "initial_ids": [
+        "C051",
+        "C045",
+        "C044",
+        "C015",
+        "C052",
+        "C006",
+        "C025",
+        "C010",
+        "C054",
+        "C013"
+      ],
+      "reranked_ids": [
+        "C044",
+        "C045",
+        "C051"
+      ],
+      "initial_at_k": {
+        "hit": 1.0,
+        "precision": 0.1,
+        "recall": 1.0,
+        "mrr": 0.3333333333333333,
+        "ndcg": 0.5
+      },
+      "baseline_at_final_k": {
+        "hit": 1.0,
+        "precision": 0.3333333333333333,
+        "recall": 1.0,
+        "mrr": 0.3333333333333333,
+        "ndcg": 0.5
+      },
+      "reranked_at_final_k": {
+        "hit": 1.0,
+        "precision": 0.3333333333333333,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0
+      },
+      "retrieval_ms": 15.587718999995559,
+      "reranking_ms": 3502.2677130000375
+    },
+    {
+      "id": "q08",
+      "question": "Which strategic objective relates to AI in public administration?",
+      "gold": [
+        "C045",
+        "C046"
+      ],
+      "initial_ids": [
+        "C015",
+        "C010",
+        "C052",
+        "C006",
+        "C045",
+        "C016",
+        "C005",
+        "C007",
+        "C002",
+        "C044"
+      ],
+      "reranked_ids": [
+        "C010",
+        "C045",
+        "C016"
+      ],
+      "initial_at_k": {
+        "hit": 1.0,
+        "precision": 0.1,
+        "recall": 0.5,
+        "mrr": 0.2,
+        "ndcg": 0.23719771276929622
+      },
+      "baseline_at_final_k": {
+        "hit": 0.0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "mrr": 0.0,
+        "ndcg": 0.0
+      },
+      "reranked_at_final_k": {
+        "hit": 1.0,
+        "precision": 0.3333333333333333,
+        "recall": 0.5,
+        "mrr": 0.5,
+        "ndcg": 0.38685280723454163
+      },
+      "retrieval_ms": 35.09375099997669,
+      "reranking_ms": 4097.38860799996
+    },
+    {
+      "id": "q09",
+      "question": "Məlumatların təhlükəsizliyi və məxfiliyi üçün hansı tədbirlər planlaşdırılır?",
+      "gold": [
+        "C053",
+        "C059"
+      ],
+      "initial_ids": [
+        "C002",
+        "C013",
+        "C049",
+        "C058",
+        "C053",
+        "C057",
+        "C021",
+        "C041",
+        "C019",
+        "C065"
+      ],
+      "reranked_ids": [
+        "C013",
+        "C041",
+        "C002"
+      ],
+      "initial_at_k": {
+        "hit": 1.0,
+        "precision": 0.1,
+        "recall": 0.5,
+        "mrr": 0.2,
+        "ndcg": 0.23719771276929622
+      },
+      "baseline_at_final_k": {
+        "hit": 0.0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "mrr": 0.0,
+        "ndcg": 0.0
+      },
+      "reranked_at_final_k": {
+        "hit": 0.0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "mrr": 0.0,
+        "ndcg": 0.0
+      },
+      "retrieval_ms": 14.578249000010146,
+      "reranking_ms": 3829.8148510000374
+    },
+    {
+      "id": "q10",
+      "question": "Süni intellekt mütəxəssisləri üçün təhsil və səriştə baxımından hansı nəticələr gözlənilir?",
+      "gold": [
+        "C065",
+        "C066"
+      ],
+      "initial_ids": [
+        "C009",
+        "C039",
+        "C066",
+        "C065",
+        "C022",
+        "C040",
+        "C075",
+        "C068",
+        "C063",
+        "C006"
+      ],
+      "reranked_ids": [
+        "C066",
+        "C065",
+        "C009"
+      ],
+      "initial_at_k": {
+        "hit": 1.0,
+        "precision": 0.2,
+        "recall": 1.0,
+        "mrr": 0.3333333333333333,
+        "ndcg": 0.5706417189553201
+      },
+      "baseline_at_final_k": {
+        "hit": 1.0,
+        "precision": 0.3333333333333333,
+        "recall": 0.5,
+        "mrr": 0.3333333333333333,
+        "ndcg": 0.3065735963827292
+      },
+      "reranked_at_final_k": {
+        "hit": 1.0,
+        "precision": 0.6666666666666666,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0
+      },
+      "retrieval_ms": 18.450511999958508,
+      "reranking_ms": 4623.39740699997
+    }
+  ],
+  "pdf_sha256": "aafab72084ef1cb64e005c76e0e1ee02c6b41e2727b0077e4ff69511eaf397ee",
+  "embedding_model": "intfloat/multilingual-e5-small",
+  "reranker_model": "BAAI/bge-reranker-v2-m3",
+  "backend": "faiss",
+  "runtime": {
+    "python": "3.12.16",
+    "device": "cpu",
+    "numpy": "2.3.5",
+    "faiss": "1.16.1",
+    "sentence_transformers": "5.7.0",
+    "torch": "2.16.0+cpu"
+  }
+}
